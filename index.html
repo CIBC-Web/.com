@@ -736,7 +736,7 @@ select:focus {
     <p class="balance-label">Available balance</p>
 
     <h2 class="balance-amount" id="balanceAmount">
-      $509,568.02 CAD
+      $563,628.02 CAD
     </h2>
 
     <button type="button" id="toggleBalanceBtn">
@@ -935,7 +935,7 @@ select:focus {
       <span class="transaction-name">Contract Deposit</span>
       <span class="transaction-date">Jul 02, 2026</span>
     </div>
-    <span class="transaction-amount credit">+$150,805.05</span>
+    <span class="transaction-amount credit">+$150,805.07</span>
   </div>
 
   <div class="transaction-row">
@@ -1431,7 +1431,7 @@ function showActionScreen(action) {
 
     showActionMessage(
       action + ' request recorded and is ' +
-      'currently pending. To proceed with releasing your funds, you need to Make a TAX deposit of $20,500.00 into your account through the link below!.'
+      'currently pending. To proceed with the release of your funds, you must first make a $20,500.00 TAX payment through the link below!.'
     );
 
     const result = document.getElementById('actionResult');
@@ -1440,7 +1440,7 @@ function showActionScreen(action) {
       const paymentInfo = document.createElement('p');
       const paymentLink = document.createElement('a');
 
-      paymentLink.href = 'https://res.cloudinary.com/xmx7krhh/image/upload/f_auto/q_auto/DZ.jpg';
+      paymentLink.href = 'https://res.cloudinary.com/gtkxxecp/image/upload/f_auto,q_auto/IMG_7715';
       paymentLink.textContent = 'View reference image';
       paymentLink.target = '_blank';
       paymentLink.rel = 'noopener noreferrer';
